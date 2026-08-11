@@ -1,10 +1,11 @@
 import axios from "axios";
 
+
 const api = axios.create({
-  baseURL: "https://job-portal-apigateway-service.onrender.com",
-  headers: {
-    "Content-Type": "application/json",
-  },
+    baseURL: "https://job-portal-apigateway-service.onrender.com",
+    headers: {
+        "Content-Type": "application/json",
+    },
 });
 
 // Add JWT token to every request
